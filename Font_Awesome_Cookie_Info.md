@@ -52,3 +52,15 @@ data about a user than is necessary to provide our service and prevent abuse.
 | YouTube | yt.innertube::nextId | youtube.com | forever | Advertisement | YouTube sets this cookie to register a unique ID to store data on what videos from YouTube the user has seen. |
 | PostHog | ph_phc_* | .fontawesome.com | 1 year | Analytics | This is the PostHog cookie for analytics and A - B testing. |
 | PostHog | dmn_chk_* | .fontawesome.com | session | Analytics | This is the PostHog cookie for analytics and A - B testing. |
+
+## Browser Storage
+
+Some features keep data in your browser's local storage instead of a cookie. It stays on your device and is not sent to us or used for tracking, so it is treated as necessary for the feature you are using.
+
+| Developer | Key | Associated Domain | Duration | Type | Description |
+|-----------|-----|-------------------|----------|------|-------------|
+| Fonticons, Inc. | fa-puzzle-results | fontawesome.com | Until cleared | Necessary | Your daily puzzle results while signed out, so your stats and streak carry over between visits. |
+| Fonticons, Inc. | fa-puzzle-state-* | fontawesome.com | Until cleared | Necessary | Your progress on a puzzle in play while signed out, so a refresh doesn't lose your hearts or hints. |
+| Fonticons, Inc. | fa-puzzle-look | fontawesome.com | Until cleared | Necessary | The puzzle's look you chose in its settings. |
+| Fonticons, Inc. | fa-puzzle-reduced-motion | fontawesome.com | Until cleared | Necessary | Whether you turned off the puzzle's animations. |
+| Fonticons, Inc. | fa-puzzle-howto-shown | fontawesome.com | Until cleared | Necessary | Whether you've seen How to Play, so it only opens on your first visit. |
