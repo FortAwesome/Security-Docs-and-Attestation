@@ -64,3 +64,4 @@ Some features keep data in your browser's local storage instead of a cookie. It 
 | Fonticons, Inc. | fa-puzzle-look | fontawesome.com | Until cleared | Necessary | The puzzle's look you chose in its settings. |
 | Fonticons, Inc. | fa-puzzle-reduced-motion | fontawesome.com | Until cleared | Necessary | Whether you turned off the puzzle's animations. |
 | Fonticons, Inc. | fa-puzzle-howto-shown | fontawesome.com | Until cleared | Necessary | Whether you've seen How to Play, so it only opens on your first visit. |
+| Fonticons, Inc. | fa-puzzle-account-asks | fontawesome.com | Until cleared | Necessary | How many times we've asked you to create an account while signed out, and when, so we don't ask too often or after you say not to. |
